@@ -1,4 +1,4 @@
-1. [Requerimentos do Sistema]() 
+1. [Requerimentos do Sistema](doc/SYSTEM_REQUIREMENTS.md) 
 1. [Instalação e Setup]()
 1. [Credenciais]()
 1. Utilizando a SDK
