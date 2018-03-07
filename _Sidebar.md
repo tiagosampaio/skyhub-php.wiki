@@ -1,5 +1,5 @@
 1. [Requerimentos do Sistema](doc/SYSTEM_REQUIREMENTS.md) 
-1. [Instalação e Setup]()
+1. [Instalação e Setup]
 1. [Credenciais]()
 1. Utilizando a SDK
     1. [Instanciando a API]()
