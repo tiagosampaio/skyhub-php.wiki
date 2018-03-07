@@ -2,7 +2,7 @@
 2. [Instalação e Setup](https://github.com/tiagosampaio/skyhub-php/wiki/Instala%C3%A7%C3%A3o-e-Setup)
 3. [Credenciais](doc/CREDENTIALS.md)
 4. Utilizando a SDK
-    1. [Instanciando a API](doc/USING_API.md)
+ 1. [Instanciando a API](doc/USING_API.md)
     2. [Catálogo]()
         1. [Atributos de Produto]()
         2. [Produtos]()
