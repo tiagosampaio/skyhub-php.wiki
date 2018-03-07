@@ -1,4 +1,4 @@
-1. [Requerimentos do Sistema](doc/SYSTEM_REQUIREMENTS.md) 
+1. [Requerimentos do Sistema](https://github.com/tiagosampaio/skyhub-php/wiki/Requerimentos-do-Sistema) 
 2. [Instalação e Setup](doc/INSTALLATION.md)
 3. [Credenciais](doc/CREDENTIALS.md)
 4. Utilizando a SDK
