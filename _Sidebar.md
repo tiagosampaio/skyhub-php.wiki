@@ -1,8 +1,8 @@
 1. [Requerimentos do Sistema]() 
 1. [Instalação e Setup]()
-1. [Credenciais](doc/CREDENTIALS.md)
+1. [Credenciais]()
 1. Utilizando a SDK
-    1. [Instanciando a API](doc/USING_API.md)
+    1. [Instanciando a API]()
     1. [Catálogo]()
         1. [Atributos de Produto]()
         1. [Produtos]()
